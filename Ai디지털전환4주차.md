@@ -25,6 +25,9 @@
 # 2027 노벨상 수상자
 
 
+![Image](https://github.com/user-attachments/assets/803af974-f156-47e2-b671-da5d85db79aa)
+
+
 
 
 
