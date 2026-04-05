@@ -9,3 +9,12 @@
 
 ## 이모지
 ![Image](https://github.com/user-attachments/assets/9126802e-1323-47be-9850-06dbeb5e8785)
+
+## 숫자
+![Image](https://github.com/user-attachments/assets/75fd696c-95a3-402b-8600-422571ec8d8b)
+
+영어가 한글에 비해 토큰 수가 적어서 계산이 용이할 거 같다.
+
+# 존재하지 않는 책 독후감 쓰기
+
+
