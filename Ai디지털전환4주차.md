@@ -27,6 +27,10 @@
 
 ![Image](https://github.com/user-attachments/assets/803af974-f156-47e2-b671-da5d85db79aa)
 
+# 특정 기업에 없는 통계수치 물어보기
+
+![image](https://github.com/user-attachments/assets/8eb1710c-074b-45b6-8d8a-04ece837b0ed)
+
 
 
 
